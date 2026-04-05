@@ -1,0 +1,501 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="https://qingchun2021.github.io/sashayeyu-web/rss.xsl"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <atom:link href="https://qingchun2021.github.io/sashayeyu-web/rss.xml" rel="self" type="application/rss+xml"/>
+    <title>萨沙俄语</title>
+    <link>https://qingchun2021.github.io/sashayeyu-web/</link>
+    <description>专业的俄语学习与培训平台，提供俄语入门、专四专八考试辅导、俄语考研指导及丰富的学习资源，助您系统掌握俄语知识。</description>
+    <language>zh-CN</language>
+    <pubDate>Sun, 05 Apr 2026 14:16:29 GMT</pubDate>
+    <lastBuildDate>Sun, 05 Apr 2026 14:16:29 GMT</lastBuildDate>
+    <generator>vuepress-plugin-feed2</generator>
+    <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+    <category>工具</category>
+    <category>自动化</category>
+    <category>系统</category>
+    <item>
+      <title>萨沙俄语网站规划与运营分析</title>
+      <link>https://qingchun2021.github.io/sashayeyu-web/%E8%A7%84%E5%88%92%E8%AF%B4%E6%98%8E.html</link>
+      <guid>https://qingchun2021.github.io/sashayeyu-web/%E8%A7%84%E5%88%92%E8%AF%B4%E6%98%8E.html</guid>
+      <source url="https://qingchun2021.github.io/sashayeyu-web/rss.xml">萨沙俄语网站规划与运营分析</source>
+      <description>萨沙俄语网站规划与运营分析 项目定位 把这个网站做成一个同时承担 4 个角色的平台： 公开内容库 学习路线导航站 私域流量承接页 课程成交辅助页 一句大白话解释： 不是单纯“发文章的网站”，而是你所有内容平台的总后方。 目标用户拆分 用户群 1：零基础和轻兴趣用户 特点： 来自短视频、公众号、搜索 最怕一开始太难 最想知道“我该从哪开始”</description>
+      <pubDate>Sun, 05 Apr 2026 08:40:44 GMT</pubDate>
+      <content:encoded><![CDATA[<h1> 萨沙俄语网站规划与运营分析</h1>
+<h2> 项目定位</h2>
+<p>把这个网站做成一个同时承担 4 个角色的平台：</p>
+<ol>
+<li>公开内容库</li>
+<li>学习路线导航站</li>
+<li>私域流量承接页</li>
+<li>课程成交辅助页</li>
+</ol>
+<p>一句大白话解释：</p>
+<p>不是单纯“发文章的网站”，而是你所有内容平台的总后方。</p>
+<h2> 目标用户拆分</h2>
+<h3> 用户群 1：零基础和轻兴趣用户</h3>
+<p>特点：</p>
+<ul>
+<li>来自短视频、公众号、搜索</li>
+<li>最怕一开始太难</li>
+<li>最想知道“我该从哪开始”</li>
+</ul>
+<p>他们最缺的不是资料，而是第一步。</p>
+<h3> 用户群 2：专四专八备考学生</h3>
+<p>特点：</p>
+<ul>
+<li>时间紧，目标明确</li>
+<li>不想看泛内容，只想提分</li>
+<li>最关注题型、计划、真题和高频错误</li>
+</ul>
+<p>他们最缺的不是热闹，而是高效。</p>
+<h3> 用户群 3：俄语考研学生</h3>
+<p>特点：</p>
+<ul>
+<li>信息焦虑最重</li>
+<li>对择校、真题、复习顺序、资料真假很敏感</li>
+<li>愿意为“少走弯路”付费</li>
+</ul>
+<p>他们最缺的是确定感。</p>
+<h3> 用户群 4：潜在付费用户</h3>
+<p>特点：</p>
+<ul>
+<li>已经认可你</li>
+<li>想知道报你的课能解决什么</li>
+<li>会比较价格、内容、陪跑强度和结果</li>
+</ul>
+<p>他们最缺的是决策理由。</p>
+<h2> 当前最值得优先做的内容</h2>
+<h3> 最容易引流的内容</h3>
+<ul>
+<li>零基础怎么学俄语</li>
+<li>俄语字母和发音避坑</li>
+<li>专四专八常见失分点</li>
+<li>考研俄语如何择校</li>
+<li>一篇讲明白俄语六格</li>
+<li>一篇讲明白动词体</li>
+</ul>
+<p>原因很简单：</p>
+<p>这些内容搜索需求稳定，平台推荐也更容易吃到“新手需求”流量。</p>
+<h3> 最容易留存的内容</h3>
+<ul>
+<li>每周学习计划</li>
+<li>高频词汇清单</li>
+<li>真题拆解专题</li>
+<li>语法专题合集</li>
+<li>学习工具和资料清单</li>
+</ul>
+<p>留存的关键不是“更多内容”，而是“让学生下次还想回来接着学”。</p>
+<h3> 最容易转化的内容</h3>
+<ul>
+<li>适合零基础的系统班说明</li>
+<li>专四专八冲刺班说明</li>
+<li>考研规划服务说明</li>
+<li>免费测水平或学习规划服务</li>
+<li>报班前常见问题</li>
+</ul>
+<p>用户通常不会因为你“内容很多”就报课，而是因为你让他觉得：</p>
+<ul>
+<li>你真的懂他的阶段</li>
+<li>你有方法</li>
+<li>你能带结果</li>
+</ul>
+<h2> 建议的网站栏目结构</h2>
+<h3> 第一层：直接承接流量</h3>
+<ul>
+<li>首页</li>
+<li>俄语入门</li>
+<li>专四</li>
+<li>专八</li>
+<li>考研</li>
+</ul>
+<h3> 第二层：帮助留存和建立专业感</h3>
+<ul>
+<li>语法精讲</li>
+<li>词汇积累</li>
+<li>资料中心</li>
+<li>博客答疑</li>
+</ul>
+<h3> 第三层：承接咨询和转化</h3>
+<ul>
+<li>课程体系</li>
+<li>学习规划服务</li>
+<li>关于老师</li>
+<li>联系方式</li>
+</ul>
+<h2> 内容运营建议</h2>
+<h3> 公众号适合做什么</h3>
+<ul>
+<li>长文答疑</li>
+<li>学习路线</li>
+<li>考试经验整理</li>
+<li>网站新专题导流</li>
+</ul>
+<h3> B站适合做什么</h3>
+<ul>
+<li>系列课</li>
+<li>真题讲解</li>
+<li>长时长语法专题</li>
+<li>学习方法复盘</li>
+</ul>
+<h3> 抖音适合做什么</h3>
+<ul>
+<li>30 到 90 秒知识切片</li>
+<li>高频误区</li>
+<li>学生常见问题</li>
+<li>直播引流到网站专题页</li>
+</ul>
+<h3> 网站适合做什么</h3>
+<ul>
+<li>长期沉淀</li>
+<li>搜索承接</li>
+<li>结构化学习</li>
+<li>课程转化</li>
+</ul>
+<h2> 产品路线建议</h2>
+<h3> 第一阶段</h3>
+<p>目标：先跑起来</p>
+<ul>
+<li>独立部署</li>
+<li>首页和导航清晰</li>
+<li>核心栏目可访问</li>
+<li>有 1 套课程服务页</li>
+</ul>
+<h3> 第二阶段</h3>
+<p>目标：开始吸引学生留下来</p>
+<ul>
+<li>每个栏目补 5 到 10 篇核心内容</li>
+<li>做每周学习计划</li>
+<li>做免费资料下载页</li>
+<li>建一个统一咨询入口</li>
+</ul>
+<h3> 第三阶段</h3>
+<p>目标：提高咨询和报名转化</p>
+<ul>
+<li>加课程 FAQ</li>
+<li>加案例或学员反馈</li>
+<li>加测评或表单</li>
+<li>建立引流内容到课程页的固定链路</li>
+</ul>
+<h2> 一句话总结</h2>
+<p>这次重构不是“把模板翻译成俄语网站”这么简单，而是把它升级成你个人品牌和课程业务的内容底盘。</p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>AiEnjoy</title>
+      <link>https://qingchun2021.github.io/sashayeyu-web/ai/AIEnjoy.html</link>
+      <guid>https://qingchun2021.github.io/sashayeyu-web/ai/AIEnjoy.html</guid>
+      <source url="https://qingchun2021.github.io/sashayeyu-web/rss.xml">AiEnjoy</source>
+      <description>AiEnjoy https://autoaigpt.cn 是一个多功能网站，提供快速使用GPT、万能IT工具、博客资源、每日热棒、音乐欣赏和互动等服务。该网站汇集了丰富的资源，为用户提供了广泛的信息和工具，旨在满足用户对于技术、新闻和娱乐的需求。本报告将详细介绍https://autoaigpt.cn 网站的各项功能和特点。</description>
+      <pubDate>Sun, 05 Apr 2026 08:40:44 GMT</pubDate>
+      <content:encoded><![CDATA[<h1> AiEnjoy</h1>
+<p><a href="https://autoaigpt.cn" target="_blank" rel="noopener noreferrer">https://autoaigpt.cn</a> 是一个多功能网站，提供快速使用GPT、万能IT工具、博客资源、每日热棒、音乐欣赏和互动等服务。该网站汇集了丰富的资源，为用户提供了广泛的信息和工具，旨在满足用户对于技术、新闻和娱乐的需求。本报告将详细介绍<a href="https://autoaigpt.cn" target="_blank" rel="noopener noreferrer">https://autoaigpt.cn</a> 网站的各项功能和特点。</p>
+<h2> GPT快速使用</h2>
+<p><a href="https://sensechat.vip" target="_blank" rel="noopener noreferrer">https://sensechat.vip</a> 网站提供了GPT（生成对抗网络）的快速使用功能。GPT是一种强大的人工智能技术，可以生成自然语言文本。通过<a href="https://sensechat.vip" target="_blank" rel="noopener noreferrer">https://sensechat.vip</a> ，用户可以轻松输入问题或主题，并获得由GPT生成的高质量、有用的回答或文章。这项功能适用于各种应用场景，包括研究、写作、学习和解决问题等。</p>
+<h2> 万能IT工具</h2>
+<p><a href="https://it-tools.tech" target="_blank" rel="noopener noreferrer">https://it-tools.tech</a> 网站提供了一系列万能IT工具，旨在帮助用户解决各种技术问题和提升工作效率。这些工具包括代码转换器、数据处理工具、图像处理工具、文本处理工具等。用户可以根据自己的需求选择适当的工具，并通过简单的操作完成复杂的任务。</p>
+<h2> 博客资源</h2>
+<p><a href="https://gpt-vip.top" target="_blank" rel="noopener noreferrer">https://gpt-vip.top</a> 网站的博客资源栏目为用户提供了丰富的技术和行业相关文章。这些文章涵盖了各种主题，包括人工智能、数据科学、编程、网络安全、云计算等。用户可以通过阅读这些文章，获取最新的技术趋势、学习新知识和拓宽视野。</p>
+<h2> 每日热棒</h2>
+<p><a href="https://dailytops.eu.org" target="_blank" rel="noopener noreferrer">https://dailytops.eu.org</a> 网站的每日热棒栏目提供了当天最热门的新闻和热点话题。用户可以通过浏览这些内容，了解国内外的时事动态、科技进展和社会热点。每日热棒栏目保持更新，确保用户始终掌握最新的信息。</p>
+<h2> 音乐欣赏</h2>
+<p><a href="https://autoaigpt.cn" target="_blank" rel="noopener noreferrer">https://autoaigpt.cn</a> 网站还提供了音乐欣赏功能，用户可以在这里收听各种风格和流派的音乐。无论是放松身心、提升工作效率还是享受音乐的美妙，用户都可以在这里找到适合自己的音乐作品。</p>
+<h2> 互动社区</h2>
+<p><a href="https://gpt-vip.top" target="_blank" rel="noopener noreferrer">https://gpt-vip.top</a> 网站的互动社区为用户提供了交流和互动的平台。用户可以在社区中发表观点、提问问题、分享经验和结识新朋友。这个社区是一个开放、友好和知识共享的环境，让用户能够与其他用户共同成长和学习。</p>
+<h2> 结论</h2>
+<p><a href="https://autoaigpt.cn" target="_blank" rel="noopener noreferrer">https://autoaigpt.cn</a> 网站是一个多功能的网站，为用户提供了GPT快速使用、万能IT工具、博客资源、每日热棒、音乐欣赏和互动社区等服务。通过这个网站，用户可以获取到丰富的资源，包括高质量的文本生成、实用的IT工具、专业的技术文章、时事热点、音乐享受和交流互动。<a href="https://autoaigpt.cn" target="_blank" rel="noopener noreferrer">https://autoaigpt.cn</a> 致力于满足用户对于技术、新闻和娱乐的需求，为用户提供一个全方位的在线平台。</p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>ChatGPT</title>
+      <link>https://qingchun2021.github.io/sashayeyu-web/ai/ChatGPT.html</link>
+      <guid>https://qingchun2021.github.io/sashayeyu-web/ai/ChatGPT.html</guid>
+      <source url="https://qingchun2021.github.io/sashayeyu-web/rss.xml">ChatGPT</source>
+      <description>ChatGPT 公司介绍 OpenAI是一家致力于确保人工智能（AI）能够为所有人带来好处的人工智能研究实验室。该公司成立于2015年，由Elon Musk、Sam Altman等人联合创立，旨在推动友好AI的发展，避免其集中在少数几家公司或政府手中。OpenAI的使命是确保人工智能的广泛应用能够造福全人类。 产品能力与目前模型 OpenAI的最新产品是ChatGPT，这是一种基于GPT-3模型的对话AI。GPT-3是OpenAI的第三代生成预训练转换器，它是目前最大、最强大的语言模型之一。GPT-3拥有1750亿个训练参数，能够生成极其逼真的人类语言。</description>
+      <pubDate>Sun, 05 Apr 2026 08:40:44 GMT</pubDate>
+      <content:encoded><![CDATA[<h1> ChatGPT</h1>
+<h2> 公司介绍</h2>
+<p>OpenAI是一家致力于确保人工智能（AI）能够为所有人带来好处的人工智能研究实验室。该公司成立于2015年，由Elon Musk、Sam Altman等人联合创立，旨在推动友好AI的发展，避免其集中在少数几家公司或政府手中。OpenAI的使命是确保人工智能的广泛应用能够造福全人类。</p>
+<h2> 产品能力与目前模型</h2>
+<p>OpenAI的最新产品是ChatGPT，这是一种基于GPT-3模型的对话AI。GPT-3是OpenAI的第三代生成预训练转换器，它是目前最大、最强大的语言模型之一。GPT-3拥有1750亿个训练参数，能够生成极其逼真的人类语言。</p>
+<p>OpenAI最近发布了GPT-4，这是一种更先进的语言模型。GPT-4拥有更多的训练参数，能够生成更高质量和更多样化的文本。GPT-4的发布标志着人工智能在理解和生成人类语言方面的又一重大突破。</p>
+<p>OpenAI也正在研发GPT-5。这个模型预计将拥有更多的训练参数，进一步提高语言生成的质量和多样性。</p>
+<h2> 功能与意义影响</h2>
+<p>ChatGPT的功能强大且多样。它可以理解和生成语言，进行对话，帮助编程，提供写作建议，甚至可以创作诗歌和故事。这使得ChatGPT可以在各种场景中发挥作用，包括客户服务，教育，娱乐，内容创作等。</p>
+<p>ChatGPT的意义影响深远。首先，它是人工智能技术的重要突破，展示了AI在理解和生成人类语言方面的强大能力。其次，ChatGPT可以帮助人们更有效地完成各种任务，提高生产力。最后，ChatGPT的出现也引发了关于AI伦理和社会影响的重要讨论。</p>
+<h2> 如何使用</h2>
+<p>使用ChatGPT非常简单。首先，你需要访问OpenAI的网站并注册账号。然后，你可以通过OpenAI的API来使用ChatGPT。你只需要发送一个包含你的对话内容的请求，ChatGPT就会返回一个生成的响应。你也可以通过设置一些参数来调整ChatGPT的行为，例如温度（决定输出的随机性）和最大令牌数（决定输出的长度）。</p>
+<p>总的来说，OpenAI的ChatGPT是一个强大的对话AI，它展示了人工智能在理解和生成人类语言方面的巨大潜力。无论你是开发者，创作者，还是普通用户，ChatGPT都能为你提供巨大的帮助。</p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>Midjourney</title>
+      <link>https://qingchun2021.github.io/sashayeyu-web/ai/Midjourney.html</link>
+      <guid>https://qingchun2021.github.io/sashayeyu-web/ai/Midjourney.html</guid>
+      <source url="https://qingchun2021.github.io/sashayeyu-web/rss.xml">Midjourney</source>
+      <description>Midjourney Midjourney是一款基于人工智能技术的绘画软件，它融合了深度学习算法的精髓，为用户提供了独特的绘画体验。在本文中，我们将探讨Midjourney所基于的技术以及它如何帮助用户创作个性化风格的绘画作品。 Midjourney的技术基础 Midjourney的核心技术基础是人工智能，具体而言，是深度学习算法。这些算法在绘画领域发挥了巨大的作用，让用户能够轻松地创造独特的艺术作品。这一技术能力的支持使Midjourney成为专业画家和绘画爱好者的理想选择。 文字生成图片 一种独特的生成方式是文字生成图片。Midjourney允许用户输入文字描述，然后将其转化为令人惊叹的绘画作品。无需绘画技能，用户可以用文字表达他们的创意，而Midjourney将会将其呈现为生动的图像。</description>
+      <pubDate>Sun, 05 Apr 2026 08:40:44 GMT</pubDate>
+      <content:encoded><![CDATA[<h1> Midjourney</h1>
+<p>Midjourney是一款基于人工智能技术的绘画软件，它融合了深度学习算法的精髓，为用户提供了独特的绘画体验。在本文中，我们将探讨Midjourney所基于的技术以及它如何帮助用户创作个性化风格的绘画作品。</p>
+<h2> Midjourney的技术基础</h2>
+<p>Midjourney的核心技术基础是人工智能，具体而言，是深度学习算法。这些算法在绘画领域发挥了巨大的作用，让用户能够轻松地创造独特的艺术作品。这一技术能力的支持使Midjourney成为专业画家和绘画爱好者的理想选择。</p>
+<h2> 文字生成图片</h2>
+<p>一种独特的生成方式是文字生成图片。Midjourney允许用户输入文字描述，然后将其转化为令人惊叹的绘画作品。无需绘画技能，用户可以用文字表达他们的创意，而Midjourney将会将其呈现为生动的图像。</p>
+<h2> 图片生成图片</h2>
+<p>Midjourney还支持图片生成图片的方式。用户可以上传现有的图片，然后让人工智能技术将其转化为全新的绘画作品。这为用户提供了一种以既有图像为基础，创造出令人惊叹的艺术作品的方式。</p>
+<h2> 混合图片生成图片</h2>
+<p>最后，Midjourney还提供了混合图片生成图片的选项。这意味着用户可以将文字和图片相结合，创造出充满创意的绘画作品。这种多元化的生成方式为用户提供了更多可能性，让他们能够实现他们的创意梦想。</p>
+<h2> Midjourney的用户群体</h2>
+<p>Midjourney的多样化生成方式使它适用于各种用户群体。专业画家可以利用这一工具来扩展他们的创作能力，将想法转化为艺术作品。同时，绘画爱好者也可以在无需绘画经验的情况下，轻松创建独特的绘画作品。无论您是想要展示专业技能还是纯粹追求兴趣，Midjourney都为您提供了一个创意的平台。</p>
+<h2> 结语</h2>
+<p>Midjourney是一款基于人工智能技术的绘画软件，利用深度学习算法赋予用户无限的创造力。无论您是专业画家还是绘画爱好者，Midjourney都能满足您的需求，帮助您轻松创作个性化风格的绘画作品。不管您是追求艺术的极致还是寻找灵感的初学者，Midjourney都将引领您踏上一段充满创造力的绘画之旅。试试Midjourney，探索您的无限创意潜力吧！</p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>跳过第三方软件，一步到位实现微信双开的秘密</title>
+      <link>https://qingchun2021.github.io/sashayeyu-web/posts/2017-04-18-wechat_multi_open.html</link>
+      <guid>https://qingchun2021.github.io/sashayeyu-web/posts/2017-04-18-wechat_multi_open.html</guid>
+      <source url="https://qingchun2021.github.io/sashayeyu-web/rss.xml">跳过第三方软件，一步到位实现微信双开的秘密</source>
+      <description>由于工作原因，有时候我们需要在电脑上登录多个微信。但微信限制一个客户端只能登陆一个账号，PC 端 + 网页版就成了通用方案，操作效率下降许多。 其实我们还有更好的办法。在微信 PC 版之余，同时安装微信 For Windows，就能实现客户端双开！ 微信 For Windows 安装 打开「运行」对话框，输入并启动「应用商店」或「Microsoft Store」，搜索并安装 微信 For Windows。</description>
+      <category>工具</category>
+      <pubDate>Tue, 18 Apr 2017 00:00:00 GMT</pubDate>
+      <content:encoded><![CDATA[<p>由于工作原因，有时候我们需要在电脑上登录多个微信。但微信限制一个客户端只能登陆一个账号，PC 端 + 网页版就成了通用方案，操作效率下降许多。</p>
+<p>其实我们还有更好的办法。在微信 PC 版之余，同时安装微信 For Windows，就能实现客户端双开！</p>
+<h2> 微信 For Windows 安装</h2>
+<p>打开「运行」对话框，输入并启动「应用商店」或「Microsoft Store」，搜索并安装 <code>微信 For Windows</code>。</p>
+<figure><img src="https://img.gpt-vip.top/2022-05-06-04-21-30.png?imageMogr2/format/webp" alt="" tabindex="0" loading="lazy"><figcaption></figcaption></figure>
+<p>安装好后，就能与微信 PC 版一齐启动，互不干扰。</p>
+<figure><img src="https://img.gpt-vip.top/2022-05-06-04-21-40.png?imageMogr2/format/webp" alt="" tabindex="0" loading="lazy"><figcaption></figcaption></figure>
+<h2> 开机启动两个微信</h2>
+<p>找到系统启动文件夹，文件夹路径为：<code>%AppData%\Microsoft\Windows\Start Menu\Programs\Startup</code>。或者打开「运行」对话框，输入命令「shell:startup」，回车即可打开「启动文件夹」。</p>
+<p>将微信 for windows 10 的快捷方式放到「启动」文件夹里。</p>
+<figure><img src="https://img.gpt-vip.top/2022-05-06-04-23-49.png?imageMogr2/format/webp" alt="" tabindex="0" loading="lazy"><figcaption></figcaption></figure>
+<h2> 其他方法</h2>
+<p>如果还需要继续多开微信，可以<strong>按住回车键，然后左键点击微信图标</strong>，需要开启几个就点击几次。</p>
+<p>也可以尝试 @刘舒怡 提到的办法：</p>
+<blockquote>
+<p>只要在 2 秒内快速连续双击打开软件，就能弹出很多登录界面，你想登多少个就登多少个</p>
+</blockquote>
+<p>此外，已有开发者专门为微信和 QQ 制作了多开补丁。若需同时打开四个或更多窗口，可以试用 <a href="https://github.com/huiyadanli/RevokeMsgPatcher" target="_blank" rel="noopener noreferrer">RevokeMsgPatcher</a>，国内下载链接：<a href="https://wwva.lanzouq.com/irUIX187hz3c" target="_blank" rel="noopener noreferrer">RevokeMsgPatcher.v1.6.zip</a>。</p>
+<p>然而，使用多开补丁存在一定风险。我仅尝试过其中的防撤回功能，建议在使用多开补丁时务必小心。</p>
+]]></content:encoded>
+      <enclosure url="https://img.gpt-vip.top/2022-05-06-04-21-30.png?imageMogr2/format/webp" type="image/"/>
+    </item>
+    <item>
+      <title>RSS 入门篇：Feed43&amp;FeedEx-为静态网页定制 RSS 源</title>
+      <link>https://qingchun2021.github.io/sashayeyu-web/posts/2017-04-22-rss_feed43_feedex.html</link>
+      <guid>https://qingchun2021.github.io/sashayeyu-web/posts/2017-04-22-rss_feed43_feedex.html</guid>
+      <source url="https://qingchun2021.github.io/sashayeyu-web/rss.xml">RSS 入门篇：Feed43&amp;FeedEx-为静态网页定制 RSS 源</source>
+      <description>迷上 IFTTT 等自动化应用后，我需要为各种不同的网页定制 RSS 源。其中，最容易入门的工具是 FEED43。本文是一篇介绍如何使用 FEED43 定制 RSS 源的入门指南。 ► 开始烧制属于自己的 feed 1. 进入网页 FEED43 不需要注册，点击「Create your own feed」即可使用。</description>
+      <category>自动化</category>
+      <pubDate>Sat, 22 Apr 2017 12:54:00 GMT</pubDate>
+      <content:encoded><![CDATA[<p>迷上 IFTTT 等自动化应用后，我需要为各种不同的网页定制 RSS 源。其中，最容易入门的工具是 FEED43。本文是一篇介绍如何使用 FEED43 定制 RSS 源的入门指南。</p>
+<p><strong>► 开始烧制属于自己的 feed</strong></p>
+<h2> 1. 进入网页</h2>
+<p><a href="http://www.feed43.com/" target="_blank" rel="noopener noreferrer">FEED43</a> 不需要注册，点击「Create your own feed」即可使用。</p>
+<figure><img src="https://pic1.zhimg.com/v2-b5da0b08f632376fad3925a779e373b4_r.jpg" alt="" tabindex="0" loading="lazy"><figcaption></figcaption></figure>
+<h2> 2. 选定 RSS 网页</h2>
+<p>在「Step1. Specify source page address (URL)」中输入目标网址，将 Page Source 中的内容复制到 txt 文档中，以便之后编写抓取规则。</p>
+<figure><img src="https://pic1.zhimg.com/v2-1b687a5b1c325ba6d04fbdcc13b95668_r.jpg" alt="" tabindex="0" loading="lazy"><figcaption></figcaption></figure>
+<p>如果 Page Source 显示为乱码，可将 Encoding 设置为 <strong>UTF-8</strong> 。</p>
+<h2> 3. 定制 RSS 抓取规则</h2>
+<p>「Global Search Pattern」是选择要搜索的范围，建议不填此项，这样会搜索整个页面。「Item (repeatable) Search Pattern」这部分最重要，是我们要抓取的内容。</p>
+<figure><img src="https://pic1.zhimg.com/v2-b1fa90c59739bddc0c27134cd36ba6bc_r.jpg" alt="" tabindex="0" loading="lazy"><figcaption></figcaption></figure>
+<p>仔细查看上方获取到的 Page Source，找到需要抓取的元素，输入到「Item (repeatable) Search Pattern」。</p>
+<p>测试网址：<code>http://news.163.com/special/0001386F/rank_whole.html</code>。</p>
+<p>需要抓取的源代码：</p>
+<div class="language-html line-numbers-mode" data-ext="html"><div class="line-numbers" aria-hidden="true"><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div></div></div><figure><img src="https://pic2.zhimg.com/v2-cf6dbf2c09189f7517ec63abdc80c50d_r.jpg" alt="" tabindex="0" loading="lazy"><figcaption></figcaption></figure>
+<p><strong>抓取规则</strong>：</p>
+<div class="language-html line-numbers-mode" data-ext="html"><div class="line-numbers" aria-hidden="true"><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div></div></div><p>点击 Extract，进行抓取。</p>
+<figure><img src="https://pic4.zhimg.com/v2-e9486741a6229ab258a95147f584571b_r.jpg" alt="" tabindex="0" loading="lazy"><figcaption></figcaption></figure>
+<h2> 4. 整理 rss 输入格式</h2>
+<p>「Define output format」是 Feed 的属性，通常前三项会被自动抓取一，后三项将之前获取的 item 里面的元素填入即可，<code>{%1}</code> 对应的是链接，所以填入「Item Link」，<code>{%2}</code> 对应标题则填入到「Item Title」。</p>
+<figure><img src="https://pic1.zhimg.com/v2-b4614f5c46090f2eb762aac87d604350_r.jpg" alt="" tabindex="0" loading="lazy"><figcaption></figcaption></figure>
+<p>然后点击「preview」，完成制作，同时可以查看预览效果。</p>
+<figure><img src="https://pic2.zhimg.com/v2-498bf1f1c0b14da172498b58f59e39b9_r.jpg" alt="" tabindex="0" loading="lazy"><figcaption></figcaption></figure>
+<p>如果注册了 FEED43 的账号，可以修改 RSS 地址，但链接不能使用中文，否则会导致 RSS 出错。</p>
+<h2> 5. 获取 RSS 地址</h2>
+<p>点击 Feed URL 可得 RSS 地址，样例是 <a href="https://www.feed43.com/dianji.xml" target="_blank" rel="noopener noreferrer">https://www.feed43.com/dianji.xml</a>。</p>
+<figure><img src="https://pic1.zhimg.com/v2-f3b00e876d8df136f7d354b4fc22f900_r.jpg" alt="" tabindex="0" loading="lazy"><figcaption></figcaption></figure>
+<p>在阅读器中的效果如下：</p>
+<figure><img src="https://pic4.zhimg.com/v2-6d8f503ff3da16eb985ca1d3ae2de98f_r.jpg" alt="" tabindex="0" loading="lazy"><figcaption></figcaption></figure>
+<h2> 6. 全文抓取</h2>
+<p>FEED43 导出的条目需要点击链接才能查看内容。要在 RSS 中展示全文，需要通过 FeedEx 再转换一次。注意：FEED43 免费用户过多，需要在浏览器中打开一次才能获得真实链接（一般为 <code>http://node2.feed43.com</code>）。FeedEx 需要使用真实链接，一般 3 分钟内转换完毕。</p>
+<p>FeedEx: <a href="https://feedex.net/" target="_blank" rel="noopener noreferrer">https://feedex.net/</a></p>
+<figure><img src="https://pic4.zhimg.com/v2-8e3701adffa1d6fb4ea10dda2704988b_r.jpg" alt="" tabindex="0" loading="lazy"><figcaption></figcaption></figure>
+<p>Feeds43 的免费版每 6 小时抓取一次，最多显示最新的 20 条内容。如果网页源更新较频繁，建议使用 RSSHub 和 Huginn。</p>
+<h2> RSS 合集</h2>
+<p>汇总的 RSS 永久订阅 feeds 均通过 RSSHub 和 Huginn 制作。如果有兴趣自制 RSS，可参考以下教程。</p>
+<ul>
+<li>
+<p><a href="https://gpt-vip.top/posts/2017-04-22-rss_feed43_feedex.html" target="_blank" rel="noopener noreferrer">RSS 入门篇：FEED43&amp;FeedEx-为静态网页定制 RSS 源</a></p>
+</li>
+<li>
+<p><a href="https://gpt-vip.top/posts/2018-10-07-huginn_scraping_any_website.html" target="_blank" rel="noopener noreferrer">RSS 进阶篇：Huginn - 真·为任意网页定制 RSS 源（PhantomJs 抓取）</a></p>
+</li>
+<li>
+<p><a href="https://gpt-vip.top/posts/2019-04-01-rsshub_noob.html" target="_blank" rel="noopener noreferrer">RSS 速成篇：RSSHub 捡现成的轮子</a></p>
+</li>
+<li>
+<p><a href="https://gpt-vip.top/posts/2020-03-25-rsshub_on_vps.html" target="_blank" rel="noopener noreferrer">RSS 速成篇 2：RSSHub 自部署</a></p>
+</li>
+<li>
+<p><a href="https://gpt-vip.top/posts/2021-10-23-nas_with_rsshub_and_huginn.html" target="_blank" rel="noopener noreferrer">RSS 完结篇：节省千元服务费，RSSHub、Huginn 转移 NAS</a></p>
+</li>
+<li>
+<p><a href="https://gpt-vip.top/posts/2022-03-17-rss_persistent_link_collection.html" target="_blank" rel="noopener noreferrer">RSS 汇总篇：RSS 永久链接合集，拒绝 RSS 失效</a></p>
+</li>
+</ul>
+]]></content:encoded>
+      <enclosure url="https://pic1.zhimg.com/v2-b5da0b08f632376fad3925a779e373b4_r.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>office 2016 安装程序报错解决办法</title>
+      <link>https://qingchun2021.github.io/sashayeyu-web/posts/2017-07-28-office_2016_installer_error.html</link>
+      <guid>https://qingchun2021.github.io/sashayeyu-web/posts/2017-07-28-office_2016_installer_error.html</guid>
+      <source url="https://qingchun2021.github.io/sashayeyu-web/rss.xml">office 2016 安装程序报错解决办法</source>
+      <description>重新安装 Office 系统或更改安装组件时，经常提示：「找不到有效的安装源」，但实际这些文件都能在安装包内找到。这是由于注册表和组件而导致的报错，「找不到有效的安装源」并不是真实原因，解决方法查看下方。 解决方法 打开 regedit.exe，在注册表中找到路径 计算机\HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Office\Delivery\SourceEngine\Downloads\{90160000-00BA-0804-1000-0000000FF1CE}-C\Sources\PROPLUS16(RG)-6186D162。 修改 Path 数据，改为安装包位置，比如 F:\5.软件资源\系统重装\SW_DVD5_Office_Professional_Plus_2016_64Bit_ChnSimp_MLF_X20-42426\groove.zh-cn。 在 C 盘建立安装组件： 把安装包路径 \groove.zh-cn\ 下的文件复制到 C:\MSOCache\All Users\{90160000-00BA-0804-1000-0000000FF1CE}-C 目录下 (如果没有这个目录就自己建立)。 把安装包路径 \proplus.ww\ 下的文件复制到 C:\MSOCache\All Users\{90160000-0011-0000-1000-0000000FF1CE}-C。 将需要的程序文件放入 MSOCache 路径 MSOCache 其它的目录下内容同样根据注册表的内容把它指示的光盘中的安装文件复制到相应的目录下。如果没有那个目录就要自己建立，类似的目录一共有 12 个。 如果不想全装可以只选择需要的软件，下面以 Onenote 和 Access 为例。 Onenote 把安装包路径 \onenote.zh-cn\ 下的文件复制到 C:\MSOCache\All Users\{90160000-00A1-0804-1000-0000000FF1CE}-CC。 Access 把安装包路径 \access.zh-cn\ 下的文件复制到 C:\MSOCache\All Users\{90160000-0015-0804-1000-0000000FF1CE}-C。 最后进入安装包运行 setup.exe 安装正常。</description>
+      <category>系统</category>
+      <pubDate>Fri, 28 Jul 2017 11:02:00 GMT</pubDate>
+      <content:encoded><![CDATA[<p>重新安装 Office 系统或更改安装组件时，经常提示：「找不到有效的安装源」，但实际这些文件都能在安装包内找到。这是由于注册表和组件而导致的报错，<strong>「找不到有效的安装源」并不是真实原因</strong>，解决方法查看下方。</p>
+<figure><img src="https://pic3.zhimg.com/v2-85bd2a49a47ee6d0c8eade7b3c249516_r.jpg" alt="" tabindex="0" loading="lazy"><figcaption></figcaption></figure>
+<h2> 解决方法</h2>
+<ol>
+<li>
+<p>打开 regedit.exe，在注册表中找到路径 <code>计算机\HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Office\Delivery\SourceEngine\Downloads\{90160000-00BA-0804-1000-0000000FF1CE}-C\Sources\PROPLUS16(RG)-6186D162</code>。</p>
+</li>
+<li>
+<p>修改 Path 数据，改为安装包位置，比如 <code>F:\5.软件资源\系统重装\SW_DVD5_Office_Professional_Plus_2016_64Bit_ChnSimp_MLF_X20-42426\groove.zh-cn</code>。</p>
+<figure><img src="https://pic3.zhimg.com/v2-650ede86dd191a8f0a1cd6e9b815377a_r.jpg" alt="" tabindex="0" loading="lazy"><figcaption></figcaption></figure>
+</li>
+<li>
+<p>在 C 盘建立安装组件：</p>
+<ul>
+<li>把安装包路径 <code>\groove.zh-cn\</code> 下的文件复制到 <code>C:\MSOCache\All Users\{90160000-00BA-0804-1000-0000000FF1CE}-C</code> 目录下 (如果没有这个目录就自己建立)。</li>
+<li>把安装包路径 <code>\proplus.ww\</code> 下的文件复制到 <code>C:\MSOCache\All Users\{90160000-0011-0000-1000-0000000FF1CE}-C</code>。</li>
+</ul>
+</li>
+<li>
+<p>将需要的程序文件放入 MSOCache 路径<br>
+MSOCache 其它的目录下内容同样根据注册表的内容把它指示的光盘中的安装文件复制到相应的目录下。如果没有那个目录就要自己建立，类似的目录一共有 12 个。<br>
+如果不想全装可以只选择需要的软件，下面以 Onenote 和 Access 为例。</p>
+<ul>
+<li><strong>Onenote</strong> 把安装包路径 <code>\onenote.zh-cn\</code> 下的文件复制到 <code>C:\MSOCache\All Users\{90160000-00A1-0804-1000-0000000FF1CE}-CC</code>。</li>
+<li><strong>Access</strong> 把安装包路径 <code>\access.zh-cn\</code> 下的文件复制到 <code>C:\MSOCache\All Users\{90160000-0015-0804-1000-0000000FF1CE}-C</code>。</li>
+</ul>
+</li>
+<li>
+<p>最后进入安装包运行 setup.exe 安装正常。</p>
+</li>
+</ol>
+<p>Office 组件报错大都是由于 MSOCache 目录被删，建议安装 Office 后不要删除该目录。使用优化工具时，要注意保留 MSOCache 目录及其下的文件。</p>
+]]></content:encoded>
+      <enclosure url="https://pic3.zhimg.com/v2-85bd2a49a47ee6d0c8eade7b3c249516_r.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>OneNote 2016 无法登陆问题解决</title>
+      <link>https://qingchun2021.github.io/sashayeyu-web/posts/2017-07-29-onenote_2016_cannot_be_logged_in.html</link>
+      <guid>https://qingchun2021.github.io/sashayeyu-web/posts/2017-07-29-onenote_2016_cannot_be_logged_in.html</guid>
+      <source url="https://qingchun2021.github.io/sashayeyu-web/rss.xml">OneNote 2016 无法登陆问题解决</source>
+      <description>OneNote 安装后，提示输入账号，但点击「下一步」始终没反应，无法进行登陆。 打开 IE 浏览器，访问 live.com，如果网页提示「登录需要启动 JavaScript」，说明问题的根源出在 IE 的设置上。</description>
+      <category>系统</category>
+      <pubDate>Sat, 29 Jul 2017 15:19:00 GMT</pubDate>
+      <content:encoded><![CDATA[<p>OneNote 安装后，提示输入账号，但点击「下一步」始终没反应，无法进行登陆。</p>
+<figure><img src="https://pic4.zhimg.com/v2-d5945359b896ffd09d9973e9597ec06b_r.jpg" alt="" tabindex="0" loading="lazy"><figcaption></figcaption></figure>
+<p>打开 IE 浏览器，访问 <a href="http://live.com" target="_blank" rel="noopener noreferrer">live.com</a>，如果网页提示「登录需要启动 JavaScript」，说明问题的根源出在 IE 的设置上。</p>
+<figure><img src="https://pic1.zhimg.com/v2-cc00b3039f755b92f9ae511c8b7debd0_r.jpg" alt="" tabindex="0" loading="lazy"><figcaption></figcaption></figure>
+<p>点击「IE 设置」&gt;「Internet 选项」&gt;「安全」&gt;「自定义级别」，然后启用脚本选项的「Java 小程序脚本」和「活动脚本」。</p>
+<figure><img src="https://pic2.zhimg.com/v2-717bf3c8b62748b62a04219435b8a75d_r.jpg" alt="" tabindex="0" loading="lazy"><figcaption></figcaption></figure>
+<figure><img src="https://pic4.zhimg.com/v2-25697b0c27aa8780c532b7a03a78dcbf_r.jpg" alt="" tabindex="0" loading="lazy"><figcaption></figcaption></figure>
+<p>完成设置后，即可正常登录并打开 OneNote。</p>
+<figure><img src="https://pic4.zhimg.com/v2-ff20ef8aa22215cba64b879775dfdf4f_r.jpg" alt="" tabindex="0" loading="lazy"><figcaption></figcaption></figure>
+]]></content:encoded>
+      <enclosure url="https://pic4.zhimg.com/v2-d5945359b896ffd09d9973e9597ec06b_r.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>电脑关机了，第二天一看确又开着的？让系统正常关机！</title>
+      <link>https://qingchun2021.github.io/sashayeyu-web/posts/2017-09-02-forced_shutdown.html</link>
+      <guid>https://qingchun2021.github.io/sashayeyu-web/posts/2017-09-02-forced_shutdown.html</guid>
+      <source url="https://qingchun2021.github.io/sashayeyu-web/rss.xml">电脑关机了，第二天一看确又开着的？让系统正常关机！</source>
+      <description>晚上明明按下电脑的关机键，第二天早上却发现电脑开了一晚上？这是因为后台和 GUI 应用程序在阻止或取消关机，使得系统无法正常关机。为解决此问题，可以按照以下方法授予系统自动关机权限。 手工操作 点击「开始菜单」，搜索「Regedit」，进入注册表编辑器。 打开窗口后，向注册表上方菜单输入路径 计算机\HKEY_CURRENT_USER\Control Panel\Desktop。 在右侧窗格中找到 AutoEndTasks 键值。若不存在，则新建一个名为 AutoEndTasks 的「字符串值」，并将键值的数值设为 1。AutoEndTasks 表示自动结束失去响应的程序任务。0 表示 false（默认值），而 1 表示 true，电脑会自动结束失去响应的程序。 查找或创建 WaitToKillAppTimeout 字符串值，并设定其数值为 2000。2000 以毫秒计，表示在程序失去响应后，系统将等待 2 秒后自动结束相应程序。</description>
+      <category>系统</category>
+      <pubDate>Sat, 02 Sep 2017 00:38:00 GMT</pubDate>
+      <content:encoded><![CDATA[<p>晚上明明按下电脑的关机键，第二天早上却发现电脑开了一晚上？这是因为后台和 GUI 应用程序在阻止或取消关机，使得系统无法正常关机。为解决此问题，可以按照以下方法授予系统自动关机权限。</p>
+<h2> 手工操作</h2>
+<ol>
+<li>
+<p>点击「开始菜单」，搜索「Regedit」，进入注册表编辑器。</p>
+</li>
+<li>
+<p>打开窗口后，向注册表上方菜单输入路径 <code>计算机\HKEY_CURRENT_USER\Control Panel\Desktop</code>。</p>
+</li>
+<li>
+<p>在右侧窗格中找到 <code>AutoEndTasks</code> 键值。若不存在，则新建一个名为 <code>AutoEndTasks</code> 的「字符串值」，并将键值的数值设为 <code>1</code>。AutoEndTasks 表示自动结束失去响应的程序任务。<code>0</code> 表示 false（默认值），而 <code>1</code> 表示 true，电脑会自动结束失去响应的程序。</p>
+<figure><img src="https://pic3.zhimg.com/v2-c643b9737b35f9dd9a8382c5653e3d3e_r.jpg" alt="" tabindex="0" loading="lazy"><figcaption></figcaption></figure>
+</li>
+<li>
+<p>查找或创建 <code>WaitToKillAppTimeout</code> 字符串值，并设定其数值为 2000。2000 以毫秒计，表示在程序失去响应后，系统将等待 2 秒后自动结束相应程序。</p>
+</li>
+</ol>
+<p>按照以上步骤操作，即可设置电脑默认为强制关机。</p>
+<h2> 通过脚本修改</h2>
+<p>如果你不愿手动修改注册表，可以选择以下三种脚本之一进行操作。</p>
+<h3> 注册表脚本修改</h3>
+<p>复制下列命令并粘贴至文本编辑器（如记事本）中，保存文件，扩展名为 <code>.reg</code>，如 settings.reg。双击该文件即可将修改应用到注册表中。（脚本由 @daxixi 提供）</p>
+<div class="language-reg line-numbers-mode" data-ext="reg"><div class="line-numbers" aria-hidden="true"><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div></div></div><h3> cmd 修改</h3>
+<p>以管理员权限运行 cmd（命令提示符），输入以下命令：</p>
+<div class="language-cmd line-numbers-mode" data-ext="cmd"><div class="line-numbers" aria-hidden="true"><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div></div></div><h3> PowerShell 修改</h3>
+<p>以管理员权限运行 PowerShell，输入以下命令：</p>
+<div class="language-powershell line-numbers-mode" data-ext="powershell"><div class="line-numbers" aria-hidden="true"><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div></div></div><p>——————————</p>
+<p>网上流行一种通过修改「gpedit.msc」达到快速关机的方法，但实际测试结果表明，这种方法并<strong>不能实现强制关机</strong>。以下为这种方法的操作流程记录，仅供参考：</p>
+<ol>
+<li>
+<p>点击桌面左下角“windows”图标，选择“运行”选项；</p>
+</li>
+<li>
+<p>进入运行窗口，输入“gpedit.msc”命令，按下回车键确定；</p>
+</li>
+<li>
+<p>打开本地组策略编辑器界面，依次展开“计算机配置——管理模板——系统——关机选项”文件夹；鼠标右击右侧“关闭会阻止或取消关机的应用程序的自动终止功能”选项，接着选择“编辑”功能；将弹出窗口选项更改成“已启用”，然后点击“应用——确定”按钮。</p>
+<figure><img src="https://pic4.zhimg.com/v2-4b736585b25509b036935a2f9c37d843_r.jpg" alt="" tabindex="0" loading="lazy"><figcaption></figcaption></figure>
+<p>但开启后，提示程序没有响应，无法关机。</p>
+<figure><img src="https://pic4.zhimg.com/v2-46fafee0cb6e212e793fc80268ab0917_r.jpg" alt="" tabindex="0" loading="lazy"><figcaption></figcaption></figure>
+</li>
+</ol>
+<p>修改“gpedit.msc”虽然可以撤销程序阻止关机的权限，但它并没有赋予关机进程对程序的关闭权限，因此并不能达到强制关机的效果。</p>
+]]></content:encoded>
+      <enclosure url="https://pic3.zhimg.com/v2-c643b9737b35f9dd9a8382c5653e3d3e_r.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>加速 SMB 协议，让 PC 变身小型 NAS</title>
+      <link>https://qingchun2021.github.io/sashayeyu-web/posts/2017-09-03-smb_lan_sharing.html</link>
+      <guid>https://qingchun2021.github.io/sashayeyu-web/posts/2017-09-03-smb_lan_sharing.html</guid>
+      <source url="https://qingchun2021.github.io/sashayeyu-web/rss.xml">加速 SMB 协议，让 PC 变身小型 NAS</source>
+      <description>Windows 系统开启 SMB 协议： 打开「控制面板」窗口，在「类别」查看方式下单击「程序」。 打开「程序」窗口，单击「启用或关闭 windows 功能」。 打开「windows 功能」窗口，勾选 SMB 直通。 勾选「远程差分压缩 API 支持」。</description>
+      <category>系统</category>
+      <pubDate>Sun, 03 Sep 2017 20:57:00 GMT</pubDate>
+      <content:encoded><![CDATA[<p>Windows 系统开启 SMB 协议：</p>
+<ol>
+<li>
+<p>打开「控制面板」窗口，在「类别」查看方式下单击「程序」。</p>
+<figure><img src="https://pic1.zhimg.com/v2-af3e5c2a16a1f245ac6584097c53be60_r.jpg" alt="" tabindex="0" loading="lazy"><figcaption></figcaption></figure>
+</li>
+<li>
+<p>打开「程序」窗口，单击「启用或关闭 windows 功能」。</p>
+<figure><img src="https://pic1.zhimg.com/v2-36207f67a5eb3aeb8ee7c1ae855b13dc_r.jpg" alt="" tabindex="0" loading="lazy"><figcaption></figcaption></figure>
+</li>
+<li>
+<p>打开「windows 功能」窗口，勾选 SMB 直通。</p>
+<figure><img src="https://pic3.zhimg.com/v2-b1feb5554e6f1da003266be9cb470dfe_r.jpg" alt="" tabindex="0" loading="lazy"><figcaption></figcaption></figure>
+</li>
+<li>
+<p>勾选「远程差分压缩 API 支持」。</p>
+<figure><img src="https://pic4.zhimg.com/v2-c5fc3e3d771b6e4bd2516372c69b340b_r.jpg" alt="" tabindex="0" loading="lazy"><figcaption></figcaption></figure>
+</li>
+</ol>
+<p>网上很多教程都要求关闭“远程差分压缩”复选框，这是对“远程差分压缩”的误解。</p>
+<p>官方解释：远程差分压缩 (RDC) 功能是一组应用程序编程接口 (API)，这些应用程序可用于确定某个文件集是否发生了变化，如果是，就检测哪部分文件进行了更改。RDC 检测文件中数据的插入、删除和重新排列，使应用程序能够仅复制文件的已更改部分。这对于在有限带宽网络（如广域网 (WAN) 连接）上复制文件非常有用。</p>
+]]></content:encoded>
+      <enclosure url="https://pic1.zhimg.com/v2-af3e5c2a16a1f245ac6584097c53be60_r.jpg" type="image/jpeg"/>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,1 @@
+import{_ as r}from"./app-f6458118.js";const o=async()=>{try{const{pageviewCount:e}=await r(()=>import("./pageview-7b624381.js"),[]);return e({serverURL:COMMENT_OPTIONS.serverURL})}catch{console.error("@waline/client is not installed!");return}};export{o as updatePageview};
