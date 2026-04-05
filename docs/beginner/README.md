@@ -1,6 +1,6 @@
 ---
 article: false
-title: 俄语入门
+title: 入门路线总览
 icon: study
 order: 1
 ---

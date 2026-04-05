@@ -1,6 +1,6 @@
 ---
 article: false
-title: 俄语专四考试
+title: 专四备考总览
 icon: exam
 order: 2
 ---

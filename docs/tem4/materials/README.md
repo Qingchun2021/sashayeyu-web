@@ -1,5 +1,5 @@
 ---
-title: 复习资料
+title: 资料导航
 icon: folder
 order: 4
 ---

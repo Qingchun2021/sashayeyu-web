@@ -1,6 +1,6 @@
 ---
 article: false
-title: 语法精讲
+title: 语法学习总览
 icon: grammar
 order: 5
 ---

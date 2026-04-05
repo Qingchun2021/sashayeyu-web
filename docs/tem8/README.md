@@ -1,6 +1,6 @@
 ---
 article: false
-title: 俄语专八考试
+title: 专八备考总览
 icon: award
 order: 3
 ---

@@ -1,6 +1,6 @@
 ---
 article: false
-title: 学习资源
+title: 资料中心总览
 icon: resource
 order: 7
 ---

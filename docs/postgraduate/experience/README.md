@@ -1,5 +1,5 @@
 ---
-title: 备考经验
+title: 经验入口
 icon: people
 order: 4
 ---

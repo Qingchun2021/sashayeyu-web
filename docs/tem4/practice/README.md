@@ -1,5 +1,5 @@
 ---
-title: 专项训练总览
+title: 训练导航
 icon: exercise
 order: 2
 ---

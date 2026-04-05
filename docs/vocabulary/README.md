@@ -1,6 +1,6 @@
 ---
 article: false
-title: 词汇积累
+title: 词汇学习总览
 icon: book
 order: 6
 ---

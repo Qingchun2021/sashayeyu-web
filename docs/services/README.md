@@ -1,6 +1,6 @@
 ---
 article: false
-title: 课程服务
+title: 课程与咨询总览
 icon: creative
 order: 8
 ---

@@ -1,6 +1,6 @@
 ---
 article: false
-title: 俄语考研
+title: 考研备考总览
 icon: school
 order: 4
 ---
